@@ -48,7 +48,3 @@ flutter {
 dependencies {
     implementation "org.jetbrains.kotlin:kotlin-stdlib:1.9.22"
 }
-
-tasks.named("preBuild") {
-    dependsOn(rootProject.tasks.named("startApi"))
-}
